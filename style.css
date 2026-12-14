@@ -1,0 +1,161 @@
+/* =========================================================
+   PERSONAL PORTFOLIO - LÊ HÀ QUỐC HUY
+   Modern Tech & Clean | Dark Mode (Cyan / Teal / Blue)
+   ========================================================= */
+
+:root {
+  --bg-primary: #050914;
+  --bg-card: rgba(16, 24, 43, 0.68);
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-accent: rgba(34, 211, 238, 0.45);
+  --accent-cyan: #22d3ee;
+  --accent-blue: #38bdf8;
+  --accent-teal: #2dd4bf;
+}
+
+/* Cuộn mượt toàn trang */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+/* Thanh cuộn tùy chỉnh */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050914;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0891b2;
+}
+
+/* Lưới công nghệ nền */
+.tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 55%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 25%, #000 55%, transparent 100%);
+}
+
+/* Hiệu ứng quầng sáng nền */
+.glow-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(110px);
+  opacity: 0.22;
+}
+
+.glow-orb-1 {
+  width: 420px;
+  height: 420px;
+  top: -120px;
+  right: -80px;
+  background: radial-gradient(circle, var(--accent-cyan), transparent 70%);
+}
+
+.glow-orb-2 {
+  width: 380px;
+  height: 380px;
+  bottom: 10%;
+  left: -120px;
+  background: radial-gradient(circle, #2563eb, transparent 70%);
+}
+
+/* Navbar trạng thái khi cuộn */
+#navbar.scrolled {
+  background: rgba(5, 9, 20, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom-color: rgba(148, 163, 184, 0.12);
+  box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.7);
+}
+
+/* Trạng thái mục điều hướng đang kích hoạt */
+.nav-link.active {
+  color: #67e8f9;
+  background: rgba(6, 182, 212, 0.1);
+}
+
+/* Khung ảnh đại diện */
+.avatar-frame {
+  position: relative;
+}
+
+.avatar-glow {
+  position: absolute;
+  inset: -14px;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.35), rgba(37, 99, 235, 0.25), rgba(20, 184, 166, 0.35));
+  filter: blur(26px);
+  opacity: 0.65;
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+.avatar-frame:hover .avatar-glow {
+  opacity: 0.95;
+}
+
+/* Thẻ công nghệ (Glassmorphism + Hover tinh tế) */
+.tech-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.28s ease,
+    box-shadow 0.28s ease,
+    background-color 0.28s ease;
+}
+
+.tech-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-accent);
+  background: rgba(20, 31, 56, 0.82);
+  box-shadow:
+    0 16px 36px -16px rgba(6, 182, 212, 0.28),
+    0 0 0 1px rgba(34, 211, 238, 0.12);
+}
+
+/* Hiệu ứng xuất hiện khi cuộn trang */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Tôn trọng tùy chọn giảm chuyển động của hệ điều hành */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .tech-card,
+  .avatar-glow {
+    transition: none;
+  }
+}
