@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06121f"/>
+      <stop offset="100%" stop-color="#0a1f2e"/>
+    </linearGradient>
+    <linearGradient id="acc2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="20" fill="url(#bg2)"/>
+  <g opacity="0.16" stroke="#2dd4bf" stroke-width="1">
+    <path d="M0 80H800M0 160H800M0 240H800M0 320H800M0 400H800"/>
+    <path d="M100 0V480M200 0V480M300 0V480M400 0V480M500 0V480M600 0V480M700 0V480"/>
+  </g>
+  <!-- Host Server Rack -->
+  <rect x="96" y="88" width="248" height="304" rx="16" fill="#0f172a" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="120" y="116" width="200" height="62" rx="10" fill="#162038" stroke="#334155"/>
+  <circle cx="144" cy="147" r="7" fill="#2dd4bf"/>
+  <rect x="166" y="138" width="120" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="166" y="154" width="84" height="6" rx="3" fill="#475569"/>
+
+  <rect x="120" y="196" width="200" height="62" rx="10" fill="#162038" stroke="#334155"/>
+  <circle cx="144" cy="227" r="7" fill="#38bdf8"/>
+  <rect x="166" y="218" width="130" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="166" y="234" width="96" height="6" rx="3" fill="#475569"/>
+
+  <rect x="120" y="276" width="200" height="62" rx="10" fill="#162038" stroke="#334155"/>
+  <circle cx="144" cy="307" r="7" fill="#22d3ee"/>
+  <rect x="166" y="298" width="110" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="166" y="314" width="76" height="6" rx="3" fill="#475569"/>
+
+  <!-- Sync / Backup Connection -->
+  <path d="M358 240H442" stroke="url(#acc2)" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="400" cy="240" r="24" fill="#0b1120" stroke="#2dd4bf" stroke-width="2"/>
+  <path d="M392 236L400 228L408 236M400 228V252" stroke="#5eead4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Backup Vault / Recovery Node -->
+  <rect x="456" y="114" width="248" height="252" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="2"/>
+  <ellipse cx="580" cy="176" rx="68" ry="22" fill="#162038" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M512 176V236C512 248.15 542.44 258 580 258C617.56 258 648 248.15 648 236V176" fill="#131e36" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M512 206C512 218.15 542.44 228 580 228C617.56 228 648 218.15 648 206" stroke="#38bdf8" stroke-width="2"/>
+  <!-- Shield Checkmark -->
+  <rect x="502" y="284" width="156" height="52" rx="12" fill="#0f766e" fill-opacity="0.25" stroke="#2dd4bf" stroke-opacity="0.6"/>
+  <path d="M532 310L540 318L556 302" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="570" y="305" width="68" height="10" rx="5" fill="#99f6e4" opacity="0.85"/>
+</svg>
